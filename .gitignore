@@ -1,0 +1,10 @@
+node_modules/
+frontend/dist/
+backend/.venv/
+backend/__pycache__/
+backend/.env
+backend/instance/
+backend/uploads/*
+!backend/uploads/.gitkeep
+*.db
+.DS_Store
